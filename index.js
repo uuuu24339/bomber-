@@ -369,7 +369,7 @@ function updateStatus() {
   statusMessage.classList.remove('p1-turn', 'p2-turn');
 
   if (gameState === 'waiting') {
-    statusMessage.textContent = '「スタート」を押して開始';
+    statusMessage.textContent = '「ゲームスタート」を押して開始';
   } else if (gameState === 'p1_set') {
     p1Card.classList.add('active');
     statusMessage.classList.add('p1-turn');
